@@ -1,0 +1,18 @@
+{
+  "name": "Versaa — ideias que viram canção",
+  "short_name": "Versaa",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#10101a",
+  "theme_color": "#10101a",
+  "lang": "pt-BR",
+  "description": "Transforme ideias em letras e caminhos de melodia.",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
