@@ -1,0 +1,7 @@
+VERSAA — protótipo web para celular
+
+Abra o index.html em um navegador moderno. Para instalar como app e usar sem conexão, publique a pasta versaa em um serviço de hospedagem estática com HTTPS (por exemplo, GitHub Pages ou Netlify) e abra o endereço no celular.
+
+O que funciona: sugestões locais de letra em português, parâmetros musicais (tom, andamento e acordes), guia simples de notas pelo alto-falante, cópia e exportação do rascunho, salvamento do último rascunho no aparelho. O layout se adapta à tela do celular e a pasta já inclui os arquivos PWA.
+
+Limite importante: nesta versão a letra usa estruturas e frases-modelo, não um modelo de IA. Para sugestões criativas realmente novas, é necessário conectar um serviço de IA a um backend protegido por chave. A guia tocada é um exemplo melódico sintetizado, não uma melodia completa alinhada à letra.
